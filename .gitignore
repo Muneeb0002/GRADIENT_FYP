@@ -1,43 +1,43 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# ROOT GITIGNORE (Frontend & Backend)
 
-# dependencies
-node_modules/
-
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
-
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
+# --- OS Specific ---
 .DS_Store
+Thumbs.db
 *.pem
 
-# local env files
-.env*.local
+# --- Root Environment ---
+.env
+.env.local
 
-# typescript
-*.tsbuildinfo
+# FRONTEND (React Native / Expo)
 
-app-example
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+frontend/expo-env.d.ts
+frontend/app-example/
+frontend/ios/
+frontend/android/
 
-# generated native folders
-/ios
-/android
+# Native Keys & Build Files
+frontend/*.jks
+frontend/*.p8
+frontend/*.p12
+frontend/*.key
+frontend/*.mobileprovision
+frontend/*.tsbuildinfo
+
+# BACKEND (Node.js / Express)
+backend/node_modules/
+backend/.env
+backend/logs/
+backend/npm-debug.*
+backend/yarn-debug.*
+backend/yarn-error.*
+
+# --- Global Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
